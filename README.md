@@ -1,0 +1,2 @@
+# LINEtoSORA2mvp
+公式LINEからテキストを打ち込んでSora2のAPIを叩いてショート動画を生成させる
